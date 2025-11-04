@@ -1,0 +1,14 @@
+$color-primario: #FF6F00;
+$color-secundario: #00BFA5;
+$color-acento: #FFD600;
+$success: $color-secundario;
+$warning: $color-acento;
+$light-green: #E0F2F1; 
+$font-stack: 'Arial', sans-serif;
+$font-titulo: 'Roboto', sans-serif;
+$breakpoints: (
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px
+);

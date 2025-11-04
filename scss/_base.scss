@@ -1,0 +1,14 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+body {
+    font-family: $font-stack;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-titulo;
+    color: #333;
+}
+.bg-light-green {
+    background-color: $light-green;
+}
